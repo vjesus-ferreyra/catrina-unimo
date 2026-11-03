@@ -1,5 +1,5 @@
 # catrina-unimo
-_Autores: [Víctor Jesús Torres Ferreyra](https://github.com/vjesus-ferreyra) Y [Alejandro](https://github.com/GoveaSQD)_
+_Autores: [Víctor Jesús Torres Ferreyra](https://github.com/vjesus-ferreyra) Y [Alejandro Govea Martinez](https://github.com/GoveaSQD)_
 
 ## Indice
 <pendiente>

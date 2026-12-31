@@ -1,0 +1,48 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Catrina: Pytest (Podman)",
+      "type": "shell",
+      "command": "make test",
+      "group": {
+        "kind": "test",
+        "isDefault": true
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Catrina: Ruff Lint (Podman)",
+      "type": "shell",
+      "command": "make lint",
+      "group": "test",
+      "problemMatcher": []
+    },
+    {
+      "label": "Catrina: Compose Up (Podman)",
+      "type": "shell",
+      "command": "podman compose up --build -d",
+      "group": "build",
+      "problemMatcher": []
+    },
+    {
+      "label": "Catrina: Compose Down (Podman)",
+      "type": "shell",
+      "command": "podman compose down",
+      "problemMatcher": []
+    },
+    {
+      "label": "Catrina: Smoke Test E2E en vivo",
+      "type": "shell",
+      "command": "bash scripts/smoke-e2e.sh",
+      "group": "test",
+      "problemMatcher": []
+    },
+    {
+      "label": "Voice Lab: Benchmark directo Piper (:5000)",
+      "type": "shell",
+      "command": "python3 voice_lab/scripts/benchmark_voice.py --voice es_MX-ald-medium",
+      "problemMatcher": []
+    }
+  ]
+}

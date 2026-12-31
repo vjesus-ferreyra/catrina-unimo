@@ -1,0 +1,50 @@
+[
+  {
+    "label": "Catrina: Pytest (Podman)",
+    "command": "make",
+    "args": ["test"],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "use_new_terminal": false,
+    "reveal": "always"
+  },
+  {
+    "label": "Catrina: Ruff Lint (Podman)",
+    "command": "make",
+    "args": ["lint"],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "use_new_terminal": false,
+    "reveal": "always"
+  },
+  {
+    "label": "Catrina: Compose Up (Podman)",
+    "command": "podman",
+    "args": ["compose", "up", "--build", "-d"],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "use_new_terminal": false,
+    "reveal": "always"
+  },
+  {
+    "label": "Catrina: Compose Down (Podman)",
+    "command": "podman",
+    "args": ["compose", "down"],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "use_new_terminal": false,
+    "reveal": "always"
+  },
+  {
+    "label": "Catrina: Smoke Test E2E en vivo",
+    "command": "bash",
+    "args": ["scripts/smoke-e2e.sh"],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "use_new_terminal": false,
+    "reveal": "always"
+  },
+  {
+    "label": "Voice Lab: Benchmark directo Piper (:5000)",
+    "command": "python3",
+    "args": ["voice_lab/scripts/benchmark_voice.py", "--voice", "es_MX-ald-medium"],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "use_new_terminal": false,
+    "reveal": "always"
+  }
+]

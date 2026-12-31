@@ -1,0 +1,154 @@
+# Guion 02 — Corpus Académico, Técnico y Conversacional (140 frases adicionales)
+
+> **Duración estimada**: 16 a 22 minutos de grabación limpia.
+> **Uso**: Combinado con el Guion 01, suma **200 clips balanceados (~25 min)** — una excelente base para tu primer *fine-tuning* de Piper `es_MX` en la **RTX 3050 de 6 GB**.
+> **Archivo de entrenamiento emparejado**: [02_corpus_metadata.csv](./02_corpus_metadata.csv) — nombra cada clip `cor_061.wav` a `cor_200.wav`.
+
+## Bloque E — Estilo cátedra, docencia y divulgación universitaria (cor_061 a cor_105)
+
+- **cor_061**: Bienvenidos al módulo uno, donde exploraremos los fundamentos del pensamiento crítico.
+- **cor_062**: Antes de iniciar la lectura, identifica las ideas centrales y anota tus dudas principales.
+- **cor_063**: La investigación científica parte siempre de una pregunta clara y comprobable.
+- **cor_064**: Cada teoría debe contrastarse con evidencia observable y resultados reproducibles.
+- **cor_065**: En esta lección analizaremos cómo las decisiones técnicas impactan en la vida cotidiana.
+- **cor_066**: Un buen resumen sintetiza lo esencial sin perder el rigor ni el contexto original.
+- **cor_067**: Recuerda entregar tu actividad integradora antes del viernes a medianoche.
+- **cor_068**: La comunicación efectiva combina claridad en el mensaje, respeto y escucha activa.
+- **cor_069**: Cuando estudiamos historia, comprendemos mejor los desafíos del presente y del futuro.
+- **cor_070**: Las matemáticas aplicadas son una herramienta poderosa para modelar fenómenos reales.
+- **cor_071**: La ética profesional orienta el uso responsable de la información y la tecnología.
+- **cor_072**: Observar con detenimiento los detalles permite descubrir patrones que antes pasaban inadvertidos.
+- **cor_073**: El aprendizaje colaborativo enriquece las perspectivas de todo el grupo de trabajo.
+- **cor_074**: Al finalizar esta unidad podrás diseñar, evaluar y presentar una propuesta completa.
+- **cor_075**: Tomemos una breve pausa para reflexionar sobre el ejemplo que acabamos de revisar.
+- **cor_076**: La estadística descriptiva nos ayuda a resumir grandes conjuntos de datos con precisión.
+- **cor_077**: Un indicador bien definido mide avances reales y evita conclusiones apresuradas.
+- **cor_078**: La redacción académica exige coherencia, ortografía impecable y fuentes verificables.
+- **cor_079**: No basta con memorizar definiciones; es indispensable saber aplicarlas en casos prácticos.
+- **cor_080**: En la siguiente diapositiva observarás la relación directa entre costo, calidad y tiempo.
+- **cor_081**: La innovación educativa busca acercar el conocimiento a cada estudiante de manera accesible.
+- **cor_082**: El pensamiento sistémico analiza cómo interactúan todas las partes de una organización.
+- **cor_083**: Planificar con anticipación reduce la improvisación y mejora la calidad de las entregas.
+- **cor_084**: La evaluación continua permite detectar áreas de oportunidad desde etapas muy tempranas.
+- **cor_085**: Cada disciplina aporta un vocabulario propio que conviene dominar con naturalidad.
+- **cor_086**: Si surge alguna inquietud durante el curso, utiliza el foro oficial de consultas.
+- **cor_087**: La psicología cognitiva estudia procesos como la atención, la memoria y la comprensión.
+- **cor_088**: El derecho digital regula la privacidad de los datos y los derechos de autor en línea.
+- **cor_089**: Una administración eficiente equilibra los recursos financieros con el bienestar del equipo.
+- **cor_090**: El diseño centrado en las personas prioriza la sencillez, la utilidad y la inclusión.
+- **cor_091**: La sostenibilidad ambiental requiere compromisos medibles desde cada institución educativa.
+- **cor_092**: Interpretar correctamente una gráfica evita malentendidos al momento de tomar decisiones.
+- **cor_093**: La literatura hispanoamericana destaca por su diversidad de voces, estilos y metáforas.
+- **cor_094**: El laboratorio de prácticas ofrece un espacio seguro para experimentar y aprender del error.
+- **cor_095**: Revisar las referencias bibliográficas fortalece la credibilidad de cualquier informe.
+- **cor_096**: La metodología ágil divide un proyecto extenso en iteraciones cortas y verificables.
+- **cor_097**: Documentar los acuerdos de cada junta evita confusiones semanas más adelante.
+- **cor_098**: La curiosidad intelectual es el motor principal del descubrimiento y la creatividad.
+- **cor_099**: Organizar el tiempo de estudio en bloques definidos aumenta la concentración diaria.
+- **cor_100**: El liderazgo positivo inspira confianza, reconoce el esfuerzo y promueve la autonomía.
+- **cor_101**: Comparar distintas fuentes de información fomenta un criterio propio y fundamentado.
+- **cor_102**: Las ciencias de la salud avanzan rápidamente gracias al apoyo de herramientas digitales.
+- **cor_103**: Cada capítulo concluye con un cuestionario breve para reforzar los aprendizajes clave.
+- **cor_104**: Preparar un guion bien estructurado marca la diferencia en cualquier producción audiovisual.
+- **cor_105**: Felicidades por avanzar hasta este punto; continuemos con el siguiente bloque temático.
+
+## Bloque F — Estilo podcast, conversación y diálogos dinámicos (cor_106 a cor_150)
+
+- **cor_106**: Hola, qué gusto saludarte en un episodio más de nuestro espacio institucional.
+- **cor_107**: Hoy vamos a platicar de un tema que seguramente te resultará muy interesante.
+- **cor_108**: ¿Alguna vez te has preguntado cómo funcionan las voces sintéticas modernas?
+- **cor_109**: Pues quédate con nosotros, porque en pocos minutos lo explicaremos de forma sencilla.
+- **cor_110**: ¡Exactamente! Ese punto es fundamental para entender por qué cambiamos el enfoque.
+- **cor_111**: Fíjate que al principio teníamos varias dudas sobre el rendimiento en equipos locales.
+- **cor_112**: Sin embargo, cuando hicimos las primeras pruebas nos sorprendió la velocidad de respuesta.
+- **cor_113**: Claro, no todo es perfecto desde el primer día; hay detalles que debemos afinar poco a poco.
+- **cor_114**: Por ejemplo, algunas siglas o apellidos extranjeros requieren ajustes en el diccionario.
+- **cor_115**: ¿Y cómo resolvieron ese detalle sin tener que volver a entrenar todo el modelo?
+- **cor_116**: Creamos una capa de normalización y un léxico independiente que se actualiza al instante.
+- **cor_117**: Suena muy práctico, especialmente cuando el departamento necesita producir contenido urgente.
+- **cor_118**: Totalmente de acuerdo; además, conservamos el audio original sin compresión para auditoría.
+- **cor_119**: Espera un segundo, ¿eso significa que podemos comparar versiones anteriores cuando queramos?
+- **cor_120**: Así es, cada corrección del guion queda guardada con su historial en la base de datos.
+- **cor_121**: Me encanta esa idea porque da transparencia total frente a la dirección y la rectoría.
+- **cor_122**: Oye, cambiando un poco de tema, ¿qué recomendaciones darías para grabar en casa?
+- **cor_123**: Lo más importante es cuidar el eco de la habitación y mantener constante la distancia al micrófono.
+- **cor_124**: También conviene hidratarse bien con agua natural y hacer pausas cada diez minutos.
+- **cor_125**: ¿Y qué pasa si me equivoco al leer una palabra a mitad de una oración?
+- **cor_126**: No pasa nada: respiras profundo, repites la frase completa con calma y descartas la toma mala.
+- **cor_127**: Qué buen consejo, así se mantiene un ritmo natural sin sonar cansado ni forzado.
+- **cor_128**: Oye, ¿cuánto tiempo se tarda en escuchar resultados decentes con esta tecnología?
+- **cor_129**: Con apenas treinta o cuarenta minutos de audio bien grabado ya se nota un parecido enorme.
+- **cor_130**: ¡Qué increíble! Pensé que se necesitaban cientos de horas en un estudio profesional.
+- **cor_131**: Eso sería necesario para entrenar desde cero, pero al partir de una base previa todo es más ágil.
+- **cor_132**: Entonces estamos aprovechando lo mejor del código abierto para resolver una necesidad real.
+- **cor_133**: Exacto, y lo mejor es que la institución mantiene el control completo de sus datos y voces.
+- **cor_134**: Bueno, antes de cerrar el episodio, hagamos un repaso rápido de los tres puntos clave.
+- **cor_135**: Primero, definir objetivos claros; segundo, probar con métricas reales; tercero, iterar con disciplina.
+- **cor_136**: ¿Te gustaría compartir algún comentario adicional para quienes nos escuchan hoy?
+- **cor_137**: Solo agradecer a todo el equipo por su dedicación y recordarles que este proyecto apenas comienza.
+- **cor_138**: Muchas gracias por acompañarnos en esta charla tan amena y enriquecedora.
+- **cor_139**: No olvides descargar el material complementario desde la plataforma del curso.
+- **cor_140**: Nos escuchamos muy pronto en la próxima emisión. ¡Hasta luego y excelente semana!
+- **cor_141**: Por cierto, verifica que los audífonos estén conectados antes de reproducir la muestra.
+- **cor_142**: ¿Notaste cómo cambia la entonación cuando colocamos signos de interrogación correctamente?
+- **cor_143**: Sí, la puntuación bien puesta guía las pausas y hace que el discurso suene mucho más humano.
+- **cor_144**: A veces basta agregar una coma o separar dos párrafos para mejorar toda una narración.
+- **cor_145**: En verdad, cuidar el guion escrito es la mitad del secreto de una gran locución.
+- **cor_146**: Déjame revisar el tablero de métricas para confirmar cuántos audios llevamos esta tarde.
+- **cor_147**: Llevamos veinticuatro piezas listas, todas validadas y listas para su publicación interna.
+- **cor_148**: ¡Fantástico! Con este ritmo vamos a terminar la temporada completa antes de lo planeado.
+- **cor_149**: Solo nos falta revisar la pronunciación de dos nombres propios en el último capítulo.
+- **cor_150**: Perfecto, los añadimos al diccionario del motor y volvemos a generar el archivo en segundos.
+
+## Bloque G — Tecnología, infraestructura, comunicación institucional y variedad léxica (cor_151 a cor_200)
+
+- **cor_151**: Los contenedores garantizan que la aplicación funcione igual en desarrollo y en producción.
+- **cor_152**: Separar el motor de voz en un servicio independiente facilita las pruebas y actualizaciones.
+- **cor_153**: La base de datos relacional protege la integridad de los proyectos, usuarios y versiones.
+- **cor_154**: Cada archivo de auditoría cuenta con una huella criptográfica única para verificar que no cambió.
+- **cor_155**: El servidor procesa las solicitudes mediante una interfaz moderna documentada automáticamente.
+- **cor_156**: Al exportar en formato comprimido, los docentes pueden descargar y compartir el audio rápidamente.
+- **cor_157**: Mientras tanto, el archivo maestro permanece resguardado para análisis acústico posterior.
+- **cor_158**: Las pruebas automatizadas detectan errores antes de que el código llegue a los usuarios finales.
+- **cor_159**: Configurar las variables de entorno permite reutilizar la misma plataforma en distintos proyectos.
+- **cor_160**: El monitoreo de salud verifica en tiempo real la conexión con la base de datos y el motor.
+- **cor_161**: La seguridad informática exige validar credenciales, permisos y dominios autorizados en el servidor.
+- **cor_162**: Nunca deben guardarse contraseñas ni llaves privadas dentro del repositorio de código fuente.
+- **cor_163**: Un diseño modular reduce la deuda técnica y simplifica la incorporación de nuevos colaboradores.
+- **cor_164**: La documentación clara permite que cualquier persona del equipo comprenda las decisiones tomadas.
+- **cor_165**: Los respaldos periódicos aseguran la continuidad operativa ante cualquier imprevisto de hardware.
+- **cor_166**: El acceso controlado por roles distingue entre creadores de contenido, supervisores y administradores.
+- **cor_167**: En el aviso institucional de hoy informamos los horarios extendidos de atención a estudiantes.
+- **cor_168**: La inscripción al periodo escolar de otoño permanecerá abierta del tres al dieciocho de agosto.
+- **cor_169**: Invitamos a la comunidad académica a participar en la jornada anual de ciencia e innovación.
+- **cor_170**: Las becas de excelencia reconocen el desempeño constante, el compromiso social y la iniciativa.
+- **cor_171**: El departamento de servicios escolares atenderá solicitudes de lunes a viernes en horario continuo.
+- **cor_172**: Durante el receso académico se realizarán labores de mantenimiento preventivo en la red local.
+- **cor_173**: La ceremonia de graduación celebrará el esfuerzo de cientos de egresados y sus familias.
+- **cor_174**: Los talleres extracurriculares incluyen música, fotografía, robótica, debate y deportes.
+- **cor_175**: El centro de idiomas abre grupos nuevos de inglés, francés, alemán y lengua de señas.
+- **cor_176**: Cada facultad presentó propuestas concretas para modernizar sus materiales audiovisuales.
+- **cor_177**: La biblioteca digital funciona las veinticuatro horas del día los trescientos sesenta y cinco días del año.
+- **cor_178**: Mantener actualizados tus datos de contacto garantiza que recibas oportunamente cada notificación.
+- **cor_179**: El consejo académico aprobó por unanimidad la actualización del plan de estudios vigente.
+- **cor_180**: El invierno trajo mañanas frescas y cielos despejados sobre la ciudad de Morelia, Michoacán.
+- **cor_181**: El café recién hecho acompañó las primeras horas de programación y pruebas de rendimiento.
+- **cor_182**: La música clásica a volumen bajo ayuda a concentrarse durante tareas de escritura extensa.
+- **cor_183**: Un paseo breve al aire libre despeja la mente y renueva la energía para resolver problemas.
+- **cor_184**: La gastronomía mexicana combina ingredientes ancestrales, especias aromáticas y técnicas diversas.
+- **cor_185**: Los árboles del jardín ofrecían sombra agradable mientras el viento movía suavemente las hojas.
+- **cor_186**: Viajar por carretera permite apreciar montañas, valles verdes y pueblos llenos de tradición.
+- **cor_187**: El reloj de pared sonaba con calma mientras terminábamos de ordenar las carpetas digitales.
+- **cor_188**: Aprender un instrumento musical exige paciencia, oído atento y práctica constante cada día.
+- **cor_189**: La fotografía documental captura instantes irrepetibles que cuentan historias sin palabras.
+- **cor_190**: Los deportes en equipo fortalecen la coordinación, la estrategia y el compañerismo.
+- **cor_191**: Leer veinte páginas diarias amplía el vocabulario y enriquece nuestra capacidad de expresión.
+- **cor_192**: La astronomía nos recuerda lo vasto y fascinante que resulta el universo nocturno.
+- **cor_193**: En los mercados locales abundan frutas frescas como mango, guayaba, durazno, piña y sandía.
+- **cor_194**: La arquitectura colonial convive en armonía con espacios contemporáneos y centros culturales.
+- **cor_195**: Cuidar el descanso nocturno es tan importante como planear bien las actividades del día.
+- **cor_196**: La perseverancia convierte pequeños avances cotidianos en logros verdaderamente duraderos.
+- **cor_197**: Escuchar con atención antes de responder evita malentendidos y construye mejores acuerdos.
+- **cor_198**: Cada herramienta tecnológica cobra verdadero valor cuando facilita el trabajo humano real.
+- **cor_199**: Estamos listos para validar el modelo, escuchar los resultados y seguir perfeccionando la voz.
+- **cor_200**: Fin de la grabación del corpus base; muchas gracias por tu tiempo y excelente dicción.

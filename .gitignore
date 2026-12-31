@@ -218,3 +218,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Catrina runtime data (auditoría WAV, caché MP3 y modelos ONNX pesados)
+data/
+storage/
+voices/
+*.onnx
+*.onnx.json
+*.wav
+*.mp3
+*.sqlite3
+

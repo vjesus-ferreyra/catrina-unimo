@@ -1,0 +1,75 @@
+{
+  "tab_size": 4,
+  "hard_tabs": false,
+  "preferred_line_length": 100,
+  "soft_wrap": "preferred_line_length",
+  "show_wrap_guides": true,
+  "wrap_guides": [100],
+  "ensure_final_newline_on_save": true,
+  "remove_trailing_whitespace_on_save": true,
+  "format_on_save": "on",
+  "file_scan_exclusions": [
+    "**/.git",
+    "**/__pycache__",
+    "**/.pytest_cache",
+    "**/.ruff_cache",
+    "**/.venv",
+    "**/venv",
+    "data",
+    "storage",
+    "voices"
+  ],
+  "languages": {
+    "Python": {
+      "tab_size": 4,
+      "preferred_line_length": 100,
+      "format_on_save": "on",
+      "language_servers": ["ruff", "..."],
+      "formatter": [
+        { "code_action": "source.fixAll.ruff" },
+        { "code_action": "source.organizeImports.ruff" },
+        { "language_server": { "name": "ruff" } }
+      ]
+    },
+    "YAML": {
+      "tab_size": 2,
+      "format_on_save": "on"
+    },
+    "JSON": {
+      "tab_size": 2,
+      "format_on_save": "on"
+    },
+    "JSONC": {
+      "tab_size": 2,
+      "format_on_save": "on"
+    },
+    "TOML": {
+      "tab_size": 2,
+      "format_on_save": "on"
+    },
+    "Markdown": {
+      "tab_size": 2,
+      "preferred_line_length": 100,
+      "remove_trailing_whitespace_on_save": false
+    },
+    "Dockerfile": {
+      "tab_size": 4
+    },
+    "Makefile": {
+      "hard_tabs": true,
+      "tab_size": 4
+    }
+  },
+  "lsp": {
+    "ruff": {
+      "initialization_options": {
+        "settings": {
+          "lineLength": 100,
+          "lint": {
+            "enable": true
+          }
+        }
+      }
+    }
+  }
+}

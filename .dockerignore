@@ -1,0 +1,17 @@
+.git
+.gitignore
+.env
+.venv
+venv
+__pycache__
+*.pyc
+.pytest_cache
+.ruff_cache
+data/
+storage/
+voices/
+*.wav
+*.mp3
+*.onnx
+*.onnx.json
+*.sqlite3

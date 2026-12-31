@@ -1,30 +1,48 @@
 services:
   app:
     build:
-      dockerfile: Dockerfile
-    container_name: catrina
+      context: ..
+      dockerfile: .devcontainer/Dockerfile
+    volumes:
+      - ..:/workspace:cached
+      - dev_audios:/data/audios
+    command: sleep infinity
+    environment:
+      DATABASE_URL: postgresql+psycopg://catrina:catrina_dev_password@db:5432/catrina_tts
+      TTS_SERVICE_URL: http://tts:5000
+      AUDIO_STORAGE_DIR: /data/audios
+      AUTH_MODE: disabled
     depends_on:
-          db:
-            condition: service_healthy
+      db:
+        condition: service_healthy
+      tts:
+        condition: service_healthy
+
+  tts:
+    build:
+      context: ../tts_service
+      dockerfile: Dockerfile
+    volumes:
+      - dev_voices:/data/voices
 
   db:
-      image: postgres:18
-      container_name: db
-      restart: always
-      environment:
-        POSTGRES_USER: usuario
-        POSTGRES_PASSWORD: password123
-        POSTGRES_DB: mibase
-      ports:
-        - "5432:5432"
-      volumes:
-        - pgdata:/var/lib/postgresql/data
-      # El healthcheck le pregunta a Postgres si ya acepta conexiones
-      healthcheck:
-        test: ["CMD-SHELL", "pg_isready -U usuario -d mibase"]
-        interval: 5s
-        timeout: 5s
-        retries: 5
+    image: docker.io/library/postgres:17-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: catrina
+      POSTGRES_PASSWORD: catrina_dev_password
+      POSTGRES_DB: catrina_tts
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U catrina -d catrina_tts"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
 
 volumes:
   pgdata:
+  dev_voices:
+  dev_audios:

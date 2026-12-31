@@ -1,0 +1,90 @@
+# Orquestación estándar OCI — compatible con `docker compose` y `podman compose` (ADR-0004)
+# Uso recomendado:
+#   cp .env.example .env
+#   docker compose up --build -d    (o: podman compose up --build -d)
+
+services:
+  db:
+    image: docker.io/library/postgres:17-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-catrina_tts}
+      POSTGRES_USER: ${POSTGRES_USER:-catrina}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-catrina_dev_password}
+    ports:
+      - "${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - catrina_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-catrina} -d ${POSTGRES_DB:-catrina_tts}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  tts:
+    build:
+      context: ./tts_service
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    environment:
+      VOICES_DIR: /data/voices
+      TTS_VOICES_TO_PRELOAD: ${TTS_VOICES_TO_PRELOAD:-es_MX-ald-medium,es_MX-claude-high,es_ES-davefx-medium}
+      PIPER_USE_CUDA: ${PIPER_USE_CUDA:-false}
+    ports:
+      - "127.0.0.1:${TTS_PORT:-5000}:5000"
+    volumes:
+      - catrina_voices:/data/voices
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://127.0.0.1:5000/health"]
+      interval: 15s
+      timeout: 5s
+      start_period: 60s
+      retries: 5
+
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: runtime
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+      tts:
+        condition: service_healthy
+    environment:
+      APP_NAME: ${APP_NAME:-Catrina TTS API}
+      APP_VERSION: ${APP_VERSION:-0.1.0}
+      ORGANIZATION_NAME: ${ORGANIZATION_NAME:-Universidad Montrer}
+      ENVIRONMENT: ${ENVIRONMENT:-development}
+      LOG_LEVEL: ${LOG_LEVEL:-INFO}
+      API_HOST: 0.0.0.0
+      API_PORT: 8000
+      CORS_ORIGINS: ${CORS_ORIGINS:-http://localhost:5173,http://127.0.0.1:5173,http://localhost:4173}
+      DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-catrina}:${POSTGRES_PASSWORD:-catrina_dev_password}@db:5432/${POSTGRES_DB:-catrina_tts}
+      TTS_ENGINE: ${TTS_ENGINE:-piper}
+      TTS_SERVICE_URL: http://tts:5000
+      TTS_TIMEOUT_SECONDS: ${TTS_TIMEOUT_SECONDS:-120}
+      AUDIO_STORAGE_DIR: /data/audios
+      MAX_GENERATION_CHARACTERS: ${MAX_GENERATION_CHARACTERS:-20000}
+      DIALOGUE_PAUSE_MS: ${DIALOGUE_PAUSE_MS:-450}
+      PARAGRAPH_PAUSE_MS: ${PARAGRAPH_PAUSE_MS:-900}
+      MP3_BITRATE: ${MP3_BITRATE:-192k}
+      AUTH_MODE: ${AUTH_MODE:-disabled}
+      GOOGLE_CLIENT_ID: ${GOOGLE_CLIENT_ID:-}
+      ALLOWED_EMAIL_DOMAINS: ${ALLOWED_EMAIL_DOMAINS:-}
+    ports:
+      - "${API_PORT:-8000}:8000"
+    volumes:
+      - catrina_audios:/data/audios
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://127.0.0.1:8000/health"]
+      interval: 15s
+      timeout: 5s
+      start_period: 20s
+      retries: 5
+
+volumes:
+  catrina_pgdata:
+  catrina_voices:
+  catrina_audios:
